@@ -1,0 +1,12 @@
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\bin\Debug\KulinariaApp.exe.config
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\bin\Debug\KulinariaApp.exe
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\bin\Debug\KulinariaApp.pdb
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\obj\Debug\KulinariaApp.csproj.AssemblyReference.cache
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\obj\Debug\KulinariaApp.AddEditForm.resources
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\obj\Debug\KulinariaApp.Properties.Resources.resources
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\obj\Debug\KulinariaApp.csproj.GenerateResource.cache
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\obj\Debug\KulinariaApp.csproj.CoreCompileInputs.cache
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\obj\Debug\KulinariaApp.exe
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\obj\Debug\KulinariaApp.pdb
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\obj\Debug\KulinariaApp.FormAddRecipe.resources
+D:\Users\admin\source\repos\KulinariaApp\KulinariaApp\bin\Debug\Recipes.xml

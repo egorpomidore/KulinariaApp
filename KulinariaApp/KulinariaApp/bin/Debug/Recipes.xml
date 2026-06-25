@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<recipes>
+	<recipe>
+		<name>Борщ</name>
+		<ingredients>Свекла, капуста, картофель</ingredients>
+	</recipe>
+	<recipe>
+		<name>Омлет</name>
+		<ingredients>Яйца, молоко, соль</ingredients>
+	</recipe>
+</recipes>
